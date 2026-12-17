@@ -11,7 +11,7 @@ Dijak na **ERŠ** iz **Brd, Slovenija**, ki spoznava svet programiranja, izdelav
 - 📍 Brda, Slovenija
 - 🏋️ V prostem času se rad ukvarjam s **fitnesom**
 - 🛠️ Učim se **HTML**, **CSS** in uporabo **GitHuba**
-- 🥪 Zabavno dejstvo: sendvič si znam narediti v **2 minutah**!
+- 🥪 Zabavno dejstvo: **Rad jem!**
 
 ## Moji projekti 🚀
 - **[moj-prvi-projekt](https://github.com/Martin-Reja/moj-prvi-projekt)** – moj prvi javni repozitorij na GitHubu (spletna stran *Fitnes center IRON* v HTML in CSS).
